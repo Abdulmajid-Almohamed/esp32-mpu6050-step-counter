@@ -1,0 +1,16 @@
+# PlatformIO and generated build output
+.pio/
+build/
+*.elf
+*.bin
+*.map
+
+# Generated local ESP-IDF configuration
+sdkconfig
+sdkconfig.old
+sdkconfig.nodemcu-32s
+
+# Local editors and operating system
+.vscode/
+.idea/
+.DS_Store
