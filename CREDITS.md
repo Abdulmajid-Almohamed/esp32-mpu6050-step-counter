@@ -1,7 +1,7 @@
-# Credits and provenance
+# Credits
 
-- Source: https://github.com/Allawiq01/esp32-mpu6050-step-counter
-- Imported revision: `c9a490b`; both existing commits and original authorship are preserved.
-- Developed collaboratively as a university course project. Individual components are not attributed to the portfolio owner by this documentation.
-- No separate media assets are included in this repository.
-- No project license was present in the imported revision. No new license is granted by this preparation; dependencies retain their respective licenses.
+This group project was originally uploaded to [Allawiq01/esp32-mpu6050-step-counter](https://github.com/Allawiq01/esp32-mpu6050-step-counter). This copy starts from commit `c9a490b` and keeps both original commits.
+
+There are no separate images or other media files in the repository.
+
+The original repository does not include a project license. No license has been added here. Dependencies keep their own licenses.
