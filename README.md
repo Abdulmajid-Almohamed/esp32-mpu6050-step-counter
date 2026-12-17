@@ -71,9 +71,3 @@ This test passes and covers an empty buffer, invalid indices, overwrite behavior
 The sampling and processing tasks access the same buffer without a mutex. Clearing it while sampling is active can lose readings or give inconsistent results. At 25 Hz, the buffer holds about two seconds of data, so processing delays can also overwrite older samples.
 
 I2C transaction errors are not checked before the readings are used. The step thresholds need calibration and accuracy testing. Values are raw sensor units, and the reader's X and Z labels are swapped; the magnitude calculation uses all three axes.
-
-## Background
-
-This was a group project at university. The code was originally uploaded to [Allawiq01/esp32-mpu6050-step-counter](https://github.com/Allawiq01/esp32-mpu6050-step-counter). The original commits have been kept, though they do not show the full development process.
-
-See [CREDITS.md](CREDITS.md) for source details.
